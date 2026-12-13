@@ -26,5 +26,5 @@ Interested in infrastructure, system administration, networking, and modern depl
 ---
 
 <p align="left">
-  <img src="./assets/ethical-hacker.png" width="130" alt="Cisco Networking Academy Verified Badge" />
+  <img src="./assets/ethical-hacker.png" width="80" alt="Cisco Networking Academy Verified Badge" />
 </p>
